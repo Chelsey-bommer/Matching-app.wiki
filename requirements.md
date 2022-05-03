@@ -21,7 +21,10 @@ Could have:
 - 
 
 
-![Flow picture](/static/images/flow1)
+![flow1](https://user-images.githubusercontent.com/90182146/166423627-bc81522e-dcca-4e42-a7c2-e685e1662ea6.png)
+
+
+
 
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/stepping-stones/requirement-list
