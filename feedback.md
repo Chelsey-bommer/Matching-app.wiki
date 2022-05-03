@@ -1,4 +1,4 @@
-## Week 2 Feedback
+## Feedback op de eerste versie
 
 ### Onofficiële feedback met Zaid en Nowy
  * Het voorkeuren/filter gedeelte opslaan is interessanter voor mij om te maken, dan andere dingen.
