@@ -24,6 +24,7 @@ EJS is een templating engine die je simpele Javascript laat gebruiken, in plaats
 
 https://github.com/pugjs/pug 
 https://handlebarsjs.com/guide/expressions.html#basic-usage
+https://ejs.co/
 
 https://colorlib.com/wp/top-templating-engines-for-javascript/
 https://expressjs.com/en/resources/template-engines.html
