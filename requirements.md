@@ -21,7 +21,7 @@ Could have:
 - 
 
 
-![Flow picture](/images/flow1)
+![Flow picture](/static/images/flow1)
 
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/stepping-stones/requirement-list
