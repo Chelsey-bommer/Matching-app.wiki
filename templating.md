@@ -6,12 +6,19 @@ Pug is een templating engine waarbij je geen haakjes hoeft te gebruiken, bij het
 
 ![Pug template engine](https://user-images.githubusercontent.com/90182146/166436667-a7759c72-bf93-4191-a6d5-f929f9eb91d2.png)
 
+<br>
+
 **Handlebars**
 
 Handlebars is een simpele templating engine waar bij je dubbele curly braces gebruikt, wanneer je een variable zet in de code. Ook heb je speciale expressions die erg handig kunnen zijn, zoals blockhelpers. Dit zijn _each_ en _With_ , hiermee kun je bijvoorbeeld de informatie uit objecten en arrays halen. 
 
 ![templating-handlebars](https://user-images.githubusercontent.com/90182146/166438701-096b409f-5df4-452e-943f-3325a0555ff1.png)
 
+<br>
+
+**EJS**
+
+EJS is een templating engine die je simpele Javascript laat gebruiken, in plaats van nieuwe dingen leren. Het enige andere aan EJS is dat je soms <% %> moet gebruiken, wanneer je variabelen wilt aanroepen. EJS is handig om mee te beginnen doordat het gewoon javascript is. 
 
 ## Sources
 
