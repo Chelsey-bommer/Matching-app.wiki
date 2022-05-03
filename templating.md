@@ -1,0 +1,22 @@
+## Template Engines vergelijken
+
+**Pug**
+
+Pug is een templating engine waarbij je geen haakjes hoeft te gebruiken, bij het schrijven van je code. Dit kan er voor zorgen dat je sneller schrijft, maar het kan het ook onoverzichtelijk maken. 
+
+![Pug template engine](https://user-images.githubusercontent.com/90182146/166436667-a7759c72-bf93-4191-a6d5-f929f9eb91d2.png)
+
+**Handlebars**
+
+Handlebars is een simpele templating engine waar bij je dubbele curly braces gebruikt, wanneer je een variable zet in de code. Ook heb je speciale expressions die erg handig kunnen zijn, zoals blockhelpers. Dit zijn _each_ en _With_ , hiermee kun je bijvoorbeeld de informatie uit objecten en arrays halen. 
+
+![templating-handlebars](https://user-images.githubusercontent.com/90182146/166438701-096b409f-5df4-452e-943f-3325a0555ff1.png)
+
+
+## Sources
+
+https://github.com/pugjs/pug 
+https://handlebarsjs.com/guide/expressions.html#basic-usage
+
+https://colorlib.com/wp/top-templating-engines-for-javascript/
+https://expressjs.com/en/resources/template-engines.html
