@@ -26,6 +26,12 @@ EJS is een templating engine die je simpele Javascript laat gebruiken, in plaats
 
 
 
+## Mijn keuze
+
+Zelf wil ik EJS gaan gebruiken. Dit is omdat het javascript gebruikt, wat ik al ken, dus is het makkelijk te schrijven. Ook vind ik de code met EJS schrijven overzichtelijker dan Pug of Handlebars, en dit is een belangrijk aspect in mijn keuze. 
+
+
+
 ## Sources
 
 [https://github.com/pugjs/pug ](https://github.com/pugjs/pug )
