@@ -1,0 +1,20 @@
+## Flows
+
+### Eerste versie
+Dit is de eerste versie van de flow voor de matching app. Dit gaat vooral om het gedeelte matchen. Je kunt foto's en eigenschappen zien van het huis en dan beslissen of dit de match voor jou is. 
+
+![flow1](https://user-images.githubusercontent.com/90182146/166423627-bc81522e-dcca-4e42-a7c2-e685e1662ea6.png)
+
+
+### Tweede versie
+
+
+![wireflow2](https://user-images.githubusercontent.com/90182146/166649960-e6057719-2faf-4132-abf4-ea3feb60acfb.png)
+
+
+### Derde versie 
+
+
+![wireflow3](https://user-images.githubusercontent.com/90182146/166650459-d6e36839-5af2-4f71-875a-2e1991f46ff0.png)
+
+
