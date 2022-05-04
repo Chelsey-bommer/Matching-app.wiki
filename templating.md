@@ -29,11 +29,17 @@ EJS is een templating engine die je simpele Javascript laat gebruiken, in plaats
 ## Sources
 
 [https://github.com/pugjs/pug ](https://github.com/pugjs/pug )
+
 [https://handlebarsjs.com/guide/expressions.html#basic-usage](https://handlebarsjs.com/guide/expressions.html#basic-usage)
+
 [https://ejs.co/](https://ejs.co/)
 
 
+
 [https://blog.logrocket.com/top-express-js-template-engines-for-dynamic-html-pages/](https://blog.logrocket.com/top-express-js-template-engines-for-dynamic-html-pages/)
+
 [https://colorlib.com/wp/top-templating-engines-for-javascript/](https://colorlib.com/wp/top-templating-engines-for-javascript/)
+
 [https://expressjs.com/en/resources/template-engines.html](https://expressjs.com/en/resources/template-engines.html)
+
 [https://www.developerdrive.com/best-javascript-templating-engines/](https://www.developerdrive.com/best-javascript-templating-engines/)
