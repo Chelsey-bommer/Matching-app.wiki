@@ -23,3 +23,5 @@ Dit is de eerste versie van de flow voor de matching app. Dit gaat vooral om het
 
 ![wireflow4](https://user-images.githubusercontent.com/90182146/166655138-400269a3-62c2-4d9e-a88e-593a2353c4f8.png)
 
+Add something about different states and interaction
+
