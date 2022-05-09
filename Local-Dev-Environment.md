@@ -6,6 +6,8 @@ In Visual Studio Code heb je veel verschillende kleurenthema's. Deze zijn onderv
 
 Je hebt ook nog de mogelijkheid om je file icon thema aan te passen, maar hier zijn weinig standaard thema's voor. 
 
+_Zelf_  gebruik ik een donker thema: Monokai. Ik vind donkere thema's prettiger voor mijn ogen, en Monokai heeft goed contrasterende kleuren die het verder gebruikt. Hierdoor heb ik een goed overzicht over mijn code. 
+
 <br>
 
 **Settings**
@@ -14,7 +16,9 @@ In Visual Studio Code heb je veel instellingen die je aan of uit kan zetten. Omd
 
 * _Autosave:_ Deze kun je aan of uit zetten, en je kunt ook invoeren om hoeveel milliseconde deze autosave moet gebeuren.
 * _Minimap:_ Dit is een verkleinde versie van je document, die je ergens op je scherm kan zetten. Dit kan handig zijn als er ergens een error vormt, zo kun je deze snel vinden met de mini-map. 
-* _Auto closingbrackets:_ Dit is een instelling die automatisch de closingbrackets van de tag die je aan het schrijven bent neerzet. 
+* _Auto closingbrackets:_ Dit is een instelling die automatisch de closing-brackets van de tag die je aan het schrijven bent neerzet. 
+
+_Zelf_ heb ik al deze instellingen aanstaan. Het bespaart me moeite/tijd en geeft me een goed overzicht over mijn code. 
 
 <br>
 
@@ -26,12 +30,15 @@ In VSCode heb je de mogelijkheid om extensions toe te voegen. Deze kun je in het
 * _Bracket pair colorizer:_ Dit zorgt ervoor dat bij de verschillende brackets die je gebruikt, dat die van één paar dezelfde kleur worden. Dit geeft meer overzicht in welke bij elkaar horen. 
 * _Auto Rename Tag:_ Wanneer je een tag wilt veranderen, veranderd deze extensie gelijk de closing tag ook. 
 
+_Zelf_ 
 
 <br>
 
 ## CLI's en Configurations
 
 Voor je command center zijn er ook manieren om het te customizen. Je hebt ook kleurenthema's, verschillende prompts  en aliases.
+
+<br>
 
 **Aliases**
 
@@ -43,6 +50,8 @@ hanoi.Z
 % uc hanoi   
 % ls    
 hanoi`
+
+
 
 <br>
 
