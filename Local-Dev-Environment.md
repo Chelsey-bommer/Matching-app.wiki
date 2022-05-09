@@ -6,12 +6,15 @@ In Visual Studio Code heb je veel verschillende kleurenthema's. Deze zijn onderv
 
 Je hebt ook nog de mogelijkheid om je file icon thema aan te passen, maar hier zijn weinig standaard thema's voor. 
 
+<br>
+
 **Settings**
 
 In Visual Studio Code heb je veel instellingen die je aan of uit kan zetten. Omdat je zoveel van deze hebt kun je heel VSCode customizen naar je eigen voorkeuren. Een paar handige settings om te hebben zijn bijvoorbeeld:
 
-- Autosave: Deze kun je aan of uit zetten, en je kunt ook invoeren om hoeveel milliseconde deze autosave moet gebeuren.
-- Minimap: 
+* Autosave: Deze kun je aan of uit zetten, en je kunt ook invoeren om hoeveel milliseconde deze autosave moet gebeuren.
+* Minimap: Dit is een verkleinde versie van je document, die je ergens op je scherm kan zetten. Dit kan handig zijn als er ergens een error vormt, zo kun je deze snel vinden met de mini-map. 
+* Auto closingbrackets: Dit is een instelling die automatisch de closingbrackets van de tag die je aan het schrijven bent neerzet. 
 
 **Extensions**
 
