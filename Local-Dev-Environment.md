@@ -27,11 +27,12 @@ In VSCode heb je de mogelijkheid om extensions toe te voegen. Deze kun je in het
 * _Auto Rename Tag:_ Wanneer je een tag wilt veranderen, veranderd deze extensie gelijk de closing tag ook. 
 
 
-
 <br>
 
-**CLI's en Configurations**
+## CLI's en Configurations
 
+
+<br>
 
 ## Sources
 
