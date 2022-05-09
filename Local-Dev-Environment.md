@@ -16,7 +16,19 @@ In Visual Studio Code heb je veel instellingen die je aan of uit kan zetten. Omd
 * Minimap: Dit is een verkleinde versie van je document, die je ergens op je scherm kan zetten. Dit kan handig zijn als er ergens een error vormt, zo kun je deze snel vinden met de mini-map. 
 * Auto closingbrackets: Dit is een instelling die automatisch de closingbrackets van de tag die je aan het schrijven bent neerzet. 
 
+<br>
+
 **Extensions**
+
+In VSCode heb je de mogelijkheid om extensions toe te voegen. Deze kun je in het programma zelf zoeken, en er staan ook een paar aanbevolen. Een paar handige extensions om te hebben zijn:
+
+* Liveserver: Door deze extension kun je een live demonstratie van je website zien. Deze refresht elke keer wanneer je de file saved, dus dit is sneller dan ook de hele pagina weer moeten refreshen.
+* Bracket pair colorizer: Dit zorgt ervoor dat bij de verschillende brackets die je gebruikt, dat die van één paar dezelfde kleur worden. Dit geeft meer overzicht in welke bij elkaar horen. 
+* Auto Rename Tag: Wanneer je een tag wilt veranderen, veranderd deze extensie gelijk de closing tag ook. 
+
+
+
+<br>
 
 **CLI's en Configurations**
 
@@ -24,3 +36,5 @@ In Visual Studio Code heb je veel instellingen die je aan of uit kan zetten. Omd
 ## Sources
 
 [https://betterprogramming.pub/my-7-recommended-settings-for-visual-studio-code-96fbd9f5e21a](https://betterprogramming.pub/my-7-recommended-settings-for-visual-studio-code-96fbd9f5e21a)
+
+[https://x-team.com/blog/best-vscode-extensions/](https://x-team.com/blog/best-vscode-extensions/)
