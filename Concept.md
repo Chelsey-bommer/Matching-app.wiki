@@ -1,5 +1,3 @@
-# Concept
-
 
 ## Eerste ideeën:
 
