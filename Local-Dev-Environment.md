@@ -35,6 +35,7 @@ In VSCode heb je de mogelijkheid om extensions toe te voegen. Deze kun je in het
 
 ## Sources
 
-[https://betterprogramming.pub/my-7-recommended-settings-for-visual-studio-code-96fbd9f5e21a](https://betterprogramming.pub/my-7-recommended-settings-for-visual-studio-code-96fbd9f5e21a)
 
-[https://x-team.com/blog/best-vscode-extensions/](https://x-team.com/blog/best-vscode-extensions/)
+[Recommended Settings](https://betterprogramming.pub/my-7-recommended-settings-for-visual-studio-code-96fbd9f5e21a)
+
+[Best VSCode Extensions](https://x-team.com/blog/best-vscode-extensions/)
