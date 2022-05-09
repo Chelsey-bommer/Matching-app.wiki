@@ -33,10 +33,11 @@ Zonder CSS is de werking nog het zelfde, maar ziet het er dus minder mooi uit.
 
 ## Componenten van sites die ik gebruik waar dit op lijkt
 
-### Google agenda
+### Dropdown
 Bij Google agenda heb je wanneer je een nieuwe afspraak wilt maken, altijd dat je een tijd kan neerzetten. Wanneer je de tijd klikt komt er een vaste lijst met tijden die je kan aanklikken. Je kunt deze ook nog zelf handmatig intypen. Zo wil ik dat mijn component ook gaat werken. 
 
-![Google calendar picture](https://karenapp.io/books/gc/images/guide/question_15_image1.jpg
+![calendar](https://user-images.githubusercontent.com/90182146/167370592-da9c59fa-df9b-4305-b765-ced6d3aec38c.jpg)
+
 
 <br>
 
