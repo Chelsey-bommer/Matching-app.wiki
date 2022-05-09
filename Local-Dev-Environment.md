@@ -22,9 +22,9 @@ In Visual Studio Code heb je veel instellingen die je aan of uit kan zetten. Omd
 
 In VSCode heb je de mogelijkheid om extensions toe te voegen. Deze kun je in het programma zelf zoeken, en er staan ook een paar aanbevolen. Een paar handige extensions om te hebben zijn:
 
-* Liveserver: Door deze extension kun je een live demonstratie van je website zien. Deze refresht elke keer wanneer je de file saved, dus dit is sneller dan ook de hele pagina weer moeten refreshen.
-* Bracket pair colorizer: Dit zorgt ervoor dat bij de verschillende brackets die je gebruikt, dat die van één paar dezelfde kleur worden. Dit geeft meer overzicht in welke bij elkaar horen. 
-* Auto Rename Tag: Wanneer je een tag wilt veranderen, veranderd deze extensie gelijk de closing tag ook. 
+* _Liveserver:_ Door deze extension kun je een live demonstratie van je website zien. Deze refresht elke keer wanneer je de file saved, dus dit is sneller dan ook de hele pagina weer moeten refreshen.
+* _Bracket pair colorizer:_ Dit zorgt ervoor dat bij de verschillende brackets die je gebruikt, dat die van één paar dezelfde kleur worden. Dit geeft meer overzicht in welke bij elkaar horen. 
+* _Auto Rename Tag: _Wanneer je een tag wilt veranderen, veranderd deze extensie gelijk de closing tag ook. 
 
 
 
