@@ -31,6 +31,7 @@ In VSCode heb je de mogelijkheid om extensions toe te voegen. Deze kun je in het
 
 ## CLI's en Configurations
 
+Voor je command centre zijn er ook thema's en prompts. 
 
 <br>
 
