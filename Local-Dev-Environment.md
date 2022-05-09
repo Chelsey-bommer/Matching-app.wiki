@@ -31,7 +31,18 @@ In VSCode heb je de mogelijkheid om extensions toe te voegen. Deze kun je in het
 
 ## CLI's en Configurations
 
-Voor je command centre zijn er ook thema's en prompts. 
+Voor je command center zijn er ook manieren om het te customizen. Je hebt ook kleurenthema's, verschillende prompts  en aliases.
+
+**Aliases**
+
+Aliases zijn manieren om je vaak gebruikte commands af te korten. Bijvoorbeeld:
+
+`% alias uc=uncompress
+% ls
+hanoi.Z
+% uc hanoi
+% ls
+hanoi`
 
 <br>
 
@@ -41,3 +52,5 @@ Voor je command centre zijn er ook thema's en prompts.
 [Recommended Settings](https://betterprogramming.pub/my-7-recommended-settings-for-visual-studio-code-96fbd9f5e21a)
 
 [Best VSCode Extensions](https://x-team.com/blog/best-vscode-extensions/)
+
+[Aliases](https://zsh.sourceforge.io/Intro/intro_8.html)
