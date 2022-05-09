@@ -1,5 +1,5 @@
 ## Concept
-[Ideas & Concept](https://github.com/Chelsey-bommer/Matching-app/wiki/concept)  
+[Ideas & Concept](https://github.com/Chelsey-bommer/Matching-app/wiki/Concept)  
  [Target Audience](https://github.com/Chelsey-bommer/Matching-app/wiki/audience)
 [Job Stories](https://github.com/Chelsey-bommer/Matching-app/wiki/story)  
 [Requirements](https://github.com/Chelsey-bommer/Matching-app/wiki/requirements)  
