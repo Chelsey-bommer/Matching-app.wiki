@@ -37,17 +37,12 @@ Voor je command center zijn er ook manieren om het te customizen. Je hebt ook kl
 
 Aliases zijn manieren om je vaak gebruikte commands af te korten. Bijvoorbeeld:
 
-`% alias uc=uncompress  
-
-% ls  
-
-hanoi.Z  
-
-% uc hanoi  
-
-% ls 
-
-hanoi`  
+`% alias uc=uncompress
+% ls
+hanoi.Z
+% uc hanoi
+% ls
+hanoi` 
 
 <br>
 
