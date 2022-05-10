@@ -6,10 +6,35 @@ Linters kijken naar fouten in je code. Dit gaat om o.a. syntax errors, bugs en s
 
 * Minder errors in je code
 * Als je in een team werkt, maakt het de code consistenter en meer leesbaar
-* 
+<br>
+
+### Welke Linters zijn er?
+
+**Voor Javascript:**
+
+|               |ESLint| StandardJS | Clinton|   
+|---            |---   |---         |---     |
+|Plug&Play      |  -   |     +      |    +   |   
+|Customizable   |  +   |     -      |    +   |   
+|Duidelijke docs|  +-  |     +      |    -   |   
+
+
+<br>
 
 ## Formatters 
+
+
+
+<br>
 
 ## Sources
 
 [https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it](https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it)
+
+[https://github.com/caramelomartins/awesome-linters#javascript](https://github.com/caramelomartins/awesome-linters#javascript)
+
+[https://github.com/SamVerschueren/clinton](https://github.com/SamVerschueren/clinton)
+
+[https://eslint.org/](https://eslint.org/)
+
+[https://standardjs.com/](https://standardjs.com/)
