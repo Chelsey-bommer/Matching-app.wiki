@@ -1,0 +1,15 @@
+## Linters
+
+Een linter is een tool om errors in je code te signaleren. De naam linter komt van het Engelse woord _lint_. Dit is pluis dat van kleding afkomt, en dit komt terecht in het filter van je droger. Dit vergelijken ze dus met code, omdat kleine stukken code (of dus pluis), grote gevolgen kunnen hebben voor je website/app (of droger). 
+
+Linters kijken naar fouten in je code. Dit gaat om o.a. syntax errors, bugs en style errors. Wat zijn de voordelen van het gebruik van een Linter?:
+
+* Minder errors in je code
+* Als je in een team werkt, maakt het de code consistenter en meer leesbaar
+* 
+
+## Formatters 
+
+## Sources
+
+[https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it](https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it)
