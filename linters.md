@@ -18,6 +18,8 @@ Linters kijken naar fouten in je code. Dit gaat om o.a. syntax errors, bugs en s
 |Customizable   |  +   |     -      |    +   |   
 |Duidelijke docs|  +-  |     +      |    -   |   
 
+Zelf ga ik voor StandardJS. Het is voor mij belangrijker dat er duidelijke documentatie is, dan dat ik zelf regels kan toevoegen. 
+
 
 <br>
 
