@@ -20,6 +20,15 @@ Linters kijken naar fouten in je code. Dit gaat om o.a. syntax errors, bugs en s
 
 Zelf ga ik voor StandardJS. Het is voor mij belangrijker dat er duidelijke documentatie is, dan dat ik zelf regels kan toevoegen. 
 
+**Voor CSS**
+
+|               |CSSLint| CSSComb | Stylelint|   
+|---            |---    |---      |---       |
+|Plug&Play      |  -    |     +   |    -     |   
+|Customizable   |  -    |     +   |    +     |   
+|Duidelijke docs|  +-   |     +   |    +     |  
+
+Ik ga zelf CSSComb gebruiken
 
 <br>
 
@@ -40,3 +49,7 @@ Zelf ga ik voor StandardJS. Het is voor mij belangrijker dat er duidelijke docum
 [https://eslint.org/](https://eslint.org/)
 
 [https://standardjs.com/](https://standardjs.com/)
+
+[https://docs.sourcelevel.io/engines/csslint/](https://docs.sourcelevel.io/engines/csslint/)
+
+[https://github.com/csscomb/csscomb.js](https://github.com/csscomb/csscomb.js)
