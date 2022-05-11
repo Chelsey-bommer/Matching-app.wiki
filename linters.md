@@ -46,6 +46,8 @@ Wat bekende formatters zijn:
 
 ## Build tools
 
+Build tools zijn tools die je kunt gebruiken in je code, die het makkelijker, sneller en/of overzichtelijker maken om te schrijven.
+
 <br>
 
 ### Sass
@@ -54,13 +56,14 @@ Sass is een afkorting voor **S**yntactically **A**wesome **S**tyle**s**heet. Sas
 
 In Sass kun je bijvoorbeeld:
 * Variabele maken en deze later gebruiken. Bijvoorbeeld: kleuren aanmaken als variabelen, en deze aanhalen waar de kleur nodig is.
-* Je kunt een mixin maken, hierin zet je een aantal CSS declaraties die je vaker nodig hebt. Later wanneer je deze dus nodig hebt, hoef je alleen nog maar te zeggen @include. Dit scheelt tijd en zorgt voor minder code. 
+* Je kunt een mixin maken, hierin zet je een aantal CSS declaraties die je vaker nodig hebt. Later wanneer je deze dus nodig hebt, hoef je alleen nog maar te zeggen @include. Dit scheelt tijd en zorgt voor minder code. De mixins kan je later ook nog nieuwe arguments geven. 
+* Je kunt een property eigenschappen laten overnemen door @extend
+* Je kunt elementen met dezelfde parent laten nesten. 
 
 <br>
 
-### Browserly
 
-<br>
+
 
 ## Sources
 
