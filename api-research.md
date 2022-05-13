@@ -30,10 +30,13 @@ Om de beste te vinden zijn er een paar API's vergeleken in deze tabel.
 
 |        |Topografie API |Countries&Cities API |GeoDB   |Spot API |
 |---     |---            |---                  |---     |---      |
-|Voor JS |               |                     |        |         |
-|Gratis  |               |                     |        |         |
-|Duidelijke docs|               |               |        |         |
+|Voor JS |     +         |          +          |   ?    |    +    |
+|Gratis  |     +         |          -+         |   +*   |    +    |
+|Duidelijke docs|   +-   |          +          |   +    |    +*   |
 
+**Legenda:**
+? = Niet/moeilijk te vinden
+* = met voorwaarden
 
 ## Conclusie
 
