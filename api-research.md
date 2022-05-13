@@ -42,6 +42,7 @@ Om de beste te vinden zijn er een paar API's vergeleken in deze tabel.
 
 ## Conclusie
 
+Aan de tabel is te zien dat voor dit project gaat Spot API gebruikt worden. Dit is de beste optie vanwege makkelijk krijgen en duidelijke documentatie. 
 
 ## Sources
 
