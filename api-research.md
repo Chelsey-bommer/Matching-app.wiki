@@ -38,7 +38,7 @@ Om de beste te vinden zijn er een paar API's vergeleken in deze tabel.
 
 ? = Niet/moeilijk te vinden
 
-* = met voorwaarden
+"*" = met voorwaarden
 
 ## Conclusie
 
