@@ -35,7 +35,9 @@ Om de beste te vinden zijn er een paar API's vergeleken in deze tabel.
 |Duidelijke docs|   +-   |          +          |   +    |    +*   |
 
 **Legenda:**
+
 ? = Niet/moeilijk te vinden
+
 * = met voorwaarden
 
 ## Conclusie
