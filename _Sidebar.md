@@ -1,7 +1,7 @@
 ## Concept
 [Ideas & Concepts](https://github.com/Chelsey-bommer/Matching-app/wiki/Concept)  
  [Target Audience](https://github.com/Chelsey-bommer/Matching-app/wiki/Target-Audience)   
-[Best, Good & Bad practices](https://github.com/Chelsey-bommer/Matching-app/wiki/Best-practices)  
+[Best, Good & Bad practices](https://github.com/Chelsey-bommer/Matching-app/wiki/Best,-good-&-bad-practices)  
 [Job Stories](https://github.com/Chelsey-bommer/Matching-app/wiki/story)  
 [Requirements](https://github.com/Chelsey-bommer/Matching-app/wiki/Requirements)  
 [Design & Styling](https://github.com/Chelsey-bommer/Matching-app/wiki/design)  
