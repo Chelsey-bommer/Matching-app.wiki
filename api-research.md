@@ -2,7 +2,7 @@
 
 ## Wat is een API?
 
-Een API (Application Programming Interface) is een tool om data uit te wisselen tussen je applicatie en een server/extern programma. Dit gebeurd door middel van een **request** en een **response**. 
+Een API (Application Programming Interface) is een tool om data uit te wisselen tussen je applicatie en een server/(extern) programma. Dit gebeurd door middel van een **request** en een **response**. 
 
 Voorbeelden van bekende API's:
 * Google Maps. Deze haalt de locatie van je telefoon op, zodat deze gebruikt kan worden in het maken van routes.
@@ -17,8 +17,8 @@ Je hebt tussen API's nog verschillende categorieën: Web API's en externe API's.
 
 De app gaat om het zoeken van huizen/kamers. Hiervoor kun je voorkeuren invullen, namelijk je budget en de stad waar je wilt wonen. 
 
-Voor de **Web API**: Een die je locatie kan vinden, deze gaat gebruikt worden voor de locatie die de externe API gebruikt.
-Voor de **Externe API** : Een lijst met steden in de buurt van jouw locatie, waaruit je kan kiezen in mijn formulier. Zo kunnen er huizen in de nabije omgeving gevonden kunnen worden. Dit zorgt voor gepersonaliseerd zoeken, dit is gebruiksvriendelijker.  
+**Web API**: Een die je locatie kan vinden, deze gaat gebruikt worden voor de locatie die de externe API gebruikt.
+**Externe API** : Een lijst met steden in de buurt van jouw locatie, waaruit je kan kiezen in mijn formulier. Zo kunnen er huizen in de nabije omgeving gevonden kunnen worden. Dit zorgt voor gepersonaliseerd zoeken, dit is gebruiksvriendelijker.  
 
 
 <br>
@@ -45,6 +45,8 @@ Om de beste te vinden zijn er een paar externe API's vergeleken in deze tabel.
 ## Conclusie
 
 Aan de tabel is te zien dat voor dit project GeoDB API gebruikt worden. Dit is de beste optie, omdat deze gratis is en makkelijk in gebruik is. Ook is deze in meerdere talen te gebruiken. 
+
+Voor de web API wordt Geolocation API gebruikt, omdat dit de bekendste is.
 
 ## Sources
 
