@@ -30,7 +30,7 @@ In VSCode heb je de mogelijkheid om extensions toe te voegen. Deze kun je in het
 * **Bracket pair colorizer:** Dit zorgt ervoor dat bij de verschillende brackets die je gebruikt, dat die van één paar dezelfde kleur worden. Dit geeft meer overzicht in welke bij elkaar horen. 
 * **Auto Rename Tag:** Wanneer je een tag wilt veranderen, veranderd deze extensie gelijk de closing tag ook. 
 
-_Zelf_ 
+_Zelf_ gebruik ik Liveserver en Bracket pair colorizer, omdat deze goed overzicht geven over je code terwijl je aan het typen bent. 
 
 <br>
 
