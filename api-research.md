@@ -1,5 +1,3 @@
-# API Research
-
 ## Wat is een API?
 
 Een API (Application Programming Interface) is een tool om data uit te wisselen tussen je applicatie en een server/(extern) programma. Dit gebeurd door middel van een **request** en een **response**. 
