@@ -20,17 +20,6 @@ Linters kijken naar fouten in je code. Dit gaat om o.a. syntax errors, bugs en s
 
 Zelf ga ik voor StandardJS. Het is voor mij belangrijker dat er duidelijke documentatie is, dan dat ik zelf regels kan toevoegen. 
 
-<br>
-
-**Voor CSS**
-
-|               |CSSLint| CSSComb | Stylelint|   
-|---            |---    |---      |---       |
-|Plug&Play      |  -    |     +   |    -     |   
-|Customizable   |  -    |     +   |    +     |   
-|Duidelijke docs|  +-   |     +   |    +     |  
-
-Ik ga zelf CSSComb gebruiken
 
 <br>
 
@@ -42,6 +31,8 @@ Wat bekende formatters zijn:
 * Prettier
 * Beautifier
 * Formatter.org: Deze is alleen online te gebruiken
+
+Zelf ga ik Prettier gebruiken.
 
 <br>
 
