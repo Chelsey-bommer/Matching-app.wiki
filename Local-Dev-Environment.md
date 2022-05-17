@@ -40,6 +40,17 @@ Voor je command center zijn er ook manieren om het te customizen. Je hebt ook kl
 
 <br>
 
+**Themes**
+
+Voor de CLI zijn er ook genoeg thema's te vinden. Deze kun je downloaden door **Bash it** of **Oh My Bash** te gebruiken. 
+
+![cli-themes](https://user-images.githubusercontent.com/90182146/168788700-1dc78f2f-d279-4550-8864-fa6b70a1d61a.png)
+
+_Zelf_ gebruik ik geen extra thema's voor mijn CLI, omdat ik deze al duidelijk genoeg vind. 
+
+
+<br>
+
 **Aliases**
 
 Aliases zijn manieren om je vaak gebruikte commands af te korten. Bijvoorbeeld:
@@ -62,5 +73,7 @@ hanoi`
 [Recommended Settings](https://betterprogramming.pub/my-7-recommended-settings-for-visual-studio-code-96fbd9f5e21a)
 
 [Best VSCode Extensions](https://x-team.com/blog/best-vscode-extensions/)
+
+[CLI Bash Themes](https://bash-it.readthedocs.io/en/latest/themes-list/)
 
 [Aliases](https://zsh.sourceforge.io/Intro/intro_8.html)
