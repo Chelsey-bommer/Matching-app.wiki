@@ -14,9 +14,9 @@ _Zelf_  gebruik ik een donker thema: Monokai. Ik vind donkere thema's prettiger 
 
 In Visual Studio Code heb je veel instellingen die je aan of uit kan zetten. Omdat je zoveel van deze hebt kun je heel VSCode customizen naar je eigen voorkeuren. Een paar handige settings om te hebben zijn bijvoorbeeld:
 
-* _Autosave:_ Deze kun je aan of uit zetten, en je kunt ook invoeren om hoeveel milliseconde deze autosave moet gebeuren.
-* _Minimap:_ Dit is een verkleinde versie van je document, die je ergens op je scherm kan zetten. Dit kan handig zijn als er ergens een error vormt, zo kun je deze snel vinden met de mini-map. 
-* _Auto closingbrackets:_ Dit is een instelling die automatisch de closing-brackets van de tag die je aan het schrijven bent neerzet. 
+* **Autosave:** Deze kun je aan of uit zetten, en je kunt ook invoeren om hoeveel milliseconde deze autosave moet gebeuren.
+* **Minimap:** Dit is een verkleinde versie van je document, die je ergens op je scherm kan zetten. Dit kan handig zijn als er ergens een error vormt, zo kun je deze snel vinden met de mini-map. 
+* **Auto closingbrackets:** Dit is een instelling die automatisch de closing-brackets van de tag die je aan het schrijven bent neerzet. 
 
 _Zelf_ heb ik al deze instellingen aanstaan. Het bespaart me moeite/tijd en geeft me een goed overzicht over mijn code. 
 
@@ -26,9 +26,9 @@ _Zelf_ heb ik al deze instellingen aanstaan. Het bespaart me moeite/tijd en geef
 
 In VSCode heb je de mogelijkheid om extensions toe te voegen. Deze kun je in het programma zelf zoeken, en er staan ook een paar aanbevolen. Een paar handige extensions om te hebben zijn:
 
-* _Liveserver:_ Door deze extension kun je een live demonstratie van je website zien. Deze refresht elke keer wanneer je de file saved, dus dit is sneller dan ook de hele pagina weer moeten refreshen.
-* _Bracket pair colorizer:_ Dit zorgt ervoor dat bij de verschillende brackets die je gebruikt, dat die van één paar dezelfde kleur worden. Dit geeft meer overzicht in welke bij elkaar horen. 
-* _Auto Rename Tag:_ Wanneer je een tag wilt veranderen, veranderd deze extensie gelijk de closing tag ook. 
+* **Liveserver:** Door deze extension kun je een live demonstratie van je website zien. Deze refresht elke keer wanneer je de file saved, dus dit is sneller dan ook de hele pagina weer moeten refreshen.
+* **Bracket pair colorizer:** Dit zorgt ervoor dat bij de verschillende brackets die je gebruikt, dat die van één paar dezelfde kleur worden. Dit geeft meer overzicht in welke bij elkaar horen. 
+* **Auto Rename Tag:** Wanneer je een tag wilt veranderen, veranderd deze extensie gelijk de closing tag ook. 
 
 _Zelf_ 
 
