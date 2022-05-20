@@ -54,11 +54,22 @@ In Sass kun je bijvoorbeeld:
 
 ## clean code
 
+**Remove dead code**
+
+Om de code netjes te houden is het belangrijk om de code die niet meer gebruikt wordt weg te halen. Wanneer er later toch wel weer toegang tot die code nodig is, is dat weer terug te vinden op GitHub. 
+
+![Voor: code die niet meer nodig is staat gecomment.](https://user-images.githubusercontent.com/90182146/169497410-86cd766d-ed46-4d7a-99d4-69272d2380d1.png )
+![Na: niet gebruikte code is weg](https://user-images.githubusercontent.com/90182146/169497414-014c4657-9001-4ed0-84ed-e34a753feb6e.png)
+
+
+
+
 **Function names should say what they do**
+
 
 **Functions should only be one level of abstraction**
 
-**Remove dead code**
+
 
 **Use Promises, not callbacks**
 
@@ -82,15 +93,13 @@ In Sass kun je bijvoorbeeld:
 
 [Csslint](https://docs.sourcelevel.io/engines/csslint/)
 
-**Formatters**
 
-***
+**Formatters**
 
 [Prettier](https://prettier.io/)
 
-**Build tools**
 
-***
+**Build tools**
 
 [css-preprocessors-examples/](https://raygun.com/blog/css-preprocessors-examples/)
 
