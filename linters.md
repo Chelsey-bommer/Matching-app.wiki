@@ -66,20 +66,20 @@ Om de code netjes te houden is het belangrijk om de code die niet meer gebruikt 
 
 **Function names should say what they do** & **Use meaningful and pronounceable variable names**
 
+Het is belangrijk om je functies en variabelen duidelijke en betekenisvolle namen te geven, zodat jij en andere mensen die je code bekijken weten wat ze doen.
+
 ![varnfuncts3](https://user-images.githubusercontent.com/90182146/169503947-3eabced8-c555-411f-8de1-7ffc1799df68.jpg)
 ![varnfunct4](https://user-images.githubusercontent.com/90182146/169504143-9f4f6b30-4027-4918-9b58-57a3165e61af.jpg)
 
 
-
-
-
+**Only comment things that have business logic complexity.**
 
 
 
 
 **Use Promises, not callbacks**
 
-**Only comment things that have business logic complexity.**
+
 
 <br>
 
