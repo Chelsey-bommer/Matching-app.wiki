@@ -84,9 +84,13 @@ In Sass kun je bijvoorbeeld:
 
 **Formatters**
 
+***
+
 [Prettier](https://prettier.io/)
 
 **Build tools**
+
+***
 
 [css-preprocessors-examples/](https://raygun.com/blog/css-preprocessors-examples/)
 
