@@ -52,8 +52,19 @@ In Sass kun je bijvoorbeeld:
 
 <br>
 
+## clean code
 
+**Function names should say what they do**
 
+**Functions should only be one level of abstraction**
+
+**Remove dead code**
+
+**Use Promises, not callbacks**
+
+**Only comment things that have business logic complexity.**
+
+<br>
 
 ## Sources
 
@@ -80,3 +91,5 @@ In Sass kun je bijvoorbeeld:
 [css-preprocessors-examples/](https://raygun.com/blog/css-preprocessors-examples/)
 
 [sass-lang.com/](https://sass-lang.com/)
+
+[Clean code javascript](https://github.com/ryanmcdermott/clean-code-javascript)
