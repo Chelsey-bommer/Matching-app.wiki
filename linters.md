@@ -18,7 +18,7 @@ Linters kijken naar fouten in je code. Dit gaat om o.a. syntax errors, bugs en s
 |Customizable   |  +   |     -      |    +   |   
 |Duidelijke docs|  +-  |     +      |    -   |   
 
-Zelf ga ik voor StandardJS. Het is voor mij belangrijker dat er duidelijke documentatie is, dan dat ik zelf regels kan toevoegen. 
+Zelf ga ik voor StandardJS. Het is voor mij belangrijker dat er duidelijke documentatie is, dan dat ik zelf regels kan toevoegen. <!-- change naar voor klanten-->
 
 
 <br>
@@ -32,13 +32,13 @@ Wat bekende formatters zijn:
 * Beautifier
 * Formatter.org: Deze is alleen online te gebruiken
 
-Zelf ga ik Prettier gebruiken.
+Zelf ga ik Prettier gebruiken, omdat <!-- ??? -->
 
 <br>
 
 ## Build tools
 
-Build tools zijn tools die je kunt gebruiken in je code, die het makkelijker, sneller en/of overzichtelijker maken om te schrijven.
+Build tools zijn tools die je kunt gebruiken in je code, die het makkelijker, sneller en/of overzichtelijker maken om te schrijven. Een voorbeeld hiervan is Sass.
 
 ### Sass
 
@@ -52,22 +52,26 @@ In Sass kun je bijvoorbeeld:
 
 <br>
 
-## clean code
+## Clean code
 
 **Remove dead code**
 
 Om de code netjes te houden is het belangrijk om de code die niet meer gebruikt wordt weg te halen. Wanneer er later toch wel weer toegang tot die code nodig is, is dat weer terug te vinden op GitHub. 
 
-![Voor: code die niet meer nodig is staat gecomment.](https://user-images.githubusercontent.com/90182146/169497410-86cd766d-ed46-4d7a-99d4-69272d2380d1.png )
-![Na: niet gebruikte code is weg](https://user-images.githubusercontent.com/90182146/169497414-014c4657-9001-4ed0-84ed-e34a753feb6e.png)
+
+![Voor: code die niet meer nodig is staat gecomment.](https://user-images.githubusercontent.com/90182146/169499509-4329b2b2-cf77-42ea-ae3c-f660945ab58c.jpg)
+![Na: niet gebruikte code is weg](https://user-images.githubusercontent.com/90182146/169499214-43a7aa69-51ec-4c00-98ac-7cf08d735dd2.png)
 
 
 
+**Function names should say what they do** & **Use meaningful and pronounceable variable names**
 
-**Function names should say what they do**
+
+![Voor: onduidelijke namen voor functie en variabelen](https://user-images.githubusercontent.com/90182146/169503287-9af96a3b-c731-4035-9da7-2d202932a317.png)
+![Na](https://user-images.githubusercontent.com/90182146/169503294-1a7f0c07-45b8-41e5-aedd-1c94727d88f1.png)
 
 
-**Functions should only be one level of abstraction**
+
 
 
 
