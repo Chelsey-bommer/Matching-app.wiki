@@ -66,9 +66,11 @@ Om de code netjes te houden is het belangrijk om de code die niet meer gebruikt 
 
 **Function names should say what they do** & **Use meaningful and pronounceable variable names**
 
+![varnfuncts3](https://user-images.githubusercontent.com/90182146/169503947-3eabced8-c555-411f-8de1-7ffc1799df68.jpg)
+![varnfunct4](https://user-images.githubusercontent.com/90182146/169504143-9f4f6b30-4027-4918-9b58-57a3165e61af.jpg)
 
-![Voor: onduidelijke namen voor functie en variabelen](https://user-images.githubusercontent.com/90182146/169503287-9af96a3b-c731-4035-9da7-2d202932a317.png)
-![Na](https://user-images.githubusercontent.com/90182146/169503294-1a7f0c07-45b8-41e5-aedd-1c94727d88f1.png)
+
+
 
 
 
