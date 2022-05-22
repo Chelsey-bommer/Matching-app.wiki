@@ -74,10 +74,21 @@ Het is belangrijk om je functies en variabelen duidelijke en betekenisvolle name
 
 **Only comment things that have business logic complexity.**
 
+![before1](https://user-images.githubusercontent.com/90182146/169706122-e4d10016-c114-4929-a71e-79fa76abc913.png)
+![after1](https://user-images.githubusercontent.com/90182146/169706128-86997b61-470b-4249-ac3b-894daba02ab0.png)
+
+![before2](https://user-images.githubusercontent.com/90182146/169706133-0a7b4b82-8cb7-4e0a-b816-0ce8e3019a92.png)
+![after2](https://user-images.githubusercontent.com/90182146/169706137-491edf3a-1aac-4dc2-83bf-0c9620e7ea42.png)
 
 
 
-**Use Promises, not callbacks**
+**Formatting**
+
+Het is handig om in de package.json een pre-start script aan te maken, voor linters en formatters. Zo kun je voordat je website git pushed er met één regel code ervoor zorgen dat het netjes is.
+
+
+![prestart1](https://user-images.githubusercontent.com/90182146/169706803-9fa9ff56-0244-4edc-b666-47ca1951fba2.png)
+![prestart2](https://user-images.githubusercontent.com/90182146/169706804-31b0c025-eec2-4058-baa0-7e8999c33546.png)
 
 
 
