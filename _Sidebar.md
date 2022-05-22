@@ -11,7 +11,7 @@
 ## Configuration
  [Version Control](https://github.com/Chelsey-bommer/Matching-app/wiki/version-control)   
  [Local Dev Environment](https://github.com/Chelsey-bommer/Matching-app/wiki/Local-Dev-Environment)   
- [Linters and Standards](https://github.com/Chelsey-bommer/Matching-app/wiki/linters)  
+ [Linters and Standards](https://github.com/Chelsey-bommer/Matching-app/wiki/Linters)  
  [Deployment](https://github.com/Chelsey-bommer/Matching-app/wiki/deployment)  
 
 
