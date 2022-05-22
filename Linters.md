@@ -63,6 +63,7 @@ Om de code netjes te houden is het belangrijk om de code die niet meer gebruikt 
 
 
 <br>
+<br>
 
 
 **Function names should say what they do** & **Use meaningful and pronounceable variable names**
@@ -74,6 +75,7 @@ Het is belangrijk om je functies en variabelen duidelijke en betekenisvolle name
 
 
 <br>
+<br>
 
 
 **Only comment things that have business logic complexity.**
@@ -82,11 +84,13 @@ Het is belangrijk om je functies en variabelen duidelijke en betekenisvolle name
 <img src = "https://user-images.githubusercontent.com/90182146/169706128-86997b61-470b-4249-ac3b-894daba02ab0.png" width="600"/>
 
 <br>
+<br>
 
 <img src = "https://user-images.githubusercontent.com/90182146/169706133-0a7b4b82-8cb7-4e0a-b816-0ce8e3019a92.png" width="500"/>
 <img src = "https://user-images.githubusercontent.com/90182146/169706137-491edf3a-1aac-4dc2-83bf-0c9620e7ea42.png" width="550"/>
 
 
+<br>
 <br>
 
 **Formatting**
@@ -99,6 +103,7 @@ Het is handig om in de package.json een pre-start script aan te maken, voor lint
 
 
 <br>
+
 
 ## Sources
 
