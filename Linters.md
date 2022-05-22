@@ -1,4 +1,3 @@
-## Linters
 
 Een linter is een tool om errors in je code te signaleren. De naam linter komt van het Engelse woord _lint_. Dit is pluis dat van kleding afkomt, en dit komt terecht in het filter van je droger. Dit vergelijken ze dus met code, omdat kleine stukken code (of dus pluis), grote gevolgen kunnen hebben voor je website/app (of droger). 
 
