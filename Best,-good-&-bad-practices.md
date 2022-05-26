@@ -41,6 +41,9 @@ Bad:
 
 ## Conclusie
 
+Wat niet fijn is voor mijn website: teveel keuze, onduidelijke iconen.  
+Wat is wel goed voor mijn website: Kunnen kijken dicht in de buurt (Hier gaan de API's handig voor zijn), ook in andere landen en voorkeuren kunnen opslaan.
+
 <br>
 
 ## Sources
