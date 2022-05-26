@@ -21,7 +21,9 @@
 
 ## Concept
 
-Uit de bovenstaande ideeën is het idee om huisgenoten te zoeken gekozen, maar dan aangepast naar huizen zoeken. Match met jouw perfecte huis. Het idee is dat je dingen zoals je budget, waar je wilt wonen en eventuele andere voorkeuren kunt invullen. Zo kun je gericht zoeken op wat jij wilt. 
+Uit de bovenstaande ideeën is het concept **Huisgenoten zoeken** gekozen. Met een aanpassing ziet het concept er zo uit:
+
+In Rooms kan jij met het perfecte huis matchen. Dit doe je door jouw persoonlijke voorkeuren op te kunnen slaan, en met deze voorkeuren te zoeken naar matches. De voorkeuren die je kunt invullen zijn: in welke stad je wilt wonen en wat is je budget? De uitkomst is jouw perfecte match.
 
 
 
