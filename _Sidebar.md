@@ -1,11 +1,11 @@
 ## Concept
 [Ideas & Concepts](https://github.com/Chelsey-bommer/Matching-app/wiki/Concept)  
- [Target Audience](https://github.com/Chelsey-bommer/Matching-app/wiki/Target-Audience)   
-[Best, Good & Bad practices](https://github.com/Chelsey-bommer/Matching-app/wiki/Best,-good-&-bad-practices)  
+ [Target Audience](https://github.com/Chelsey-bommer/Matching-app/wiki/Target-Audience)     
 [Job Stories](https://github.com/Chelsey-bommer/Matching-app/wiki/story)  
 [Requirements](https://github.com/Chelsey-bommer/Matching-app/wiki/Requirements)  
+[Best, Good & Bad practices](https://github.com/Chelsey-bommer/Matching-app/wiki/Best,-good-&-bad-practices)
 [Design & Styling](https://github.com/Chelsey-bommer/Matching-app/wiki/design)  
- [Interface](https://github.com/Chelsey-bommer/Matching-app/interface)  
+ [Interface & Flow](https://github.com/Chelsey-bommer/Matching-app/interface)  
 
 
 ## Configuration
