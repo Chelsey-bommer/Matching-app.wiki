@@ -26,7 +26,6 @@
 ## Client-side
  [Progressive Enhancement](https://github.com/Chelsey-bommer/Matching-app/wiki/Progressive-enhancement)  
  [API's research](https://github.com/Chelsey-bommer/Matching-app/wiki/api-research)  
- [Client-side Component](https://github.com/Chelsey-bommer/Matching-app/wiki/component)
 
 
 
