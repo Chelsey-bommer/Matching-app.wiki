@@ -1,22 +1,24 @@
-# Huisgenoten
+## Wat willen mensen vaak weten over huizen?
 
-Wanneer je matches wil maken voor huisgenoten, is het belangrijk om te weten waar mensen naar opzoek zijn in een huisgenoot.
+**De omgeving:**
 
-## Wat willen mensen vaak weten over huisgenoten?
+Het is belangrijk voor mensen om te weten hoe de omgeving is. Dit komt door redenen zoals:
+* Is er openbaar vervoer
+* Zijn er scholen
+* Wat voor winkels zijn er in de omgeving
+* Hoe is de buurt
 
-[https://www.bustle.com/p/these-are-the-qualities-people-look-for-in-a-roommate-according-to-a-study-16974802](https://www.bustle.com/p/these-are-the-qualities-people-look-for-in-a-roommate-according-to-a-study-16974802)
+Hierom is het belangrijk om te kunnen zoeken op een specifieke omgeving en/of stad waarin ze zelf willen wonen. Zo kun je als je al een stad weet, of zelf al in een fijne stad woont, zoeken op woningen daar. 
 
-- Of ze schoon zijn (of juist niet! :)
+<br>
 
-[https://settlement.org/ontario/housing/rent-a-home/find-rental-housing/what-should-i-consider-when-choosing-a-roommate/](https://settlement.org/ontario/housing/rent-a-home/find-rental-housing/what-should-i-consider-when-choosing-a-roommate/)
+**Kosten**
 
-- Wil je echt vrienden worden of gewoon vriendelijke roommates?
-- Allergiën 
-- Werk roosters
-- Huisdieren
-- Misschien links naar sociale media, zodat je wel even de persoon kan checken
+Het is belangrijk voor mensen om te weten hoeveel een huis gaat kosten, inclusief dingen zoals verbouwingen of aanpassingen die nog moeten gebeuren. Daarom is het belangrijk om te letten op de algemene staat van een huis. Je zou ook van te voren al je eigen **budget** kunnen bepalen, en zo sowieso in de goede prijs categorie zitten.
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/empathy-map
-* https://cmdmethods.nl/cards/field/interview
-* https://cmdmethods.nl/cards/field/focus-group
+
+
+## Sources
+
+[Checklist huizen bezichtingen](https://www.wbwd.nl/blog/bezichtiging/)
+[Budget bepalen](https://hartvoorjehuis.nl/budget-verbouwen-bepalen/)
