@@ -53,14 +53,17 @@ _Zelf_ gebruik ik geen extra thema's voor mijn CLI, omdat ik deze al duidelijk g
 
 **Aliases**
 
-Aliases zijn manieren om je vaak gebruikte commands af te korten. Bijvoorbeeld:
+Aliases zijn manieren om je vaak gebruikte commands af te korten. Bijvoorbeeld wanneer je een gecomprimeerde map hebt:
 
-`% alias uc=uncompress    
-% ls    
-hanoi.Z   
-% uc hanoi   
-% ls    
-hanoi`
+before: ls -> map.Z  
+
+command -> "alias uc=uncompress"
+
+command -> "uc map"
+
+after: ls -> map
+
+In dit voorbeeld is voor uncompress de afkorting uc gemaakt, en hiermee kun je dan je mappen uitpakken in de CLI. 
 
 
 
