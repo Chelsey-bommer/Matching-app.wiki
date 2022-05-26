@@ -1,7 +1,54 @@
 ## Research bij andere woning websites
 
+Best, good en bad practices is een onderzoekmanier waarbij je kijkt naar de concurrentie, en onderzoekt wat je juist goed of slecht vind aan deze sites. 
 
 ### Funda
 
 Good:
+- Je kunt een account maken, zodat je zoekopdrachten en woningen kan opslaan
+- Je kunt filteren op kosten, grootte, bouwperiode, plaats en nog veel meer
+- Je kunt sorteren op veel dingen
+- Makkelijk filters te verwijderen/ aanpassen
+
 Bad:
+- Mogelijk te veel keuze om te filteren, dit kan de gebruiker overweldigen
+- Mogelijk te veel sorteer keuze, zie bovenstaande reden
+- Niet voor andere landen beschikbaar
+
+<br>
+
+### Jaap.nl
+
+Good:
+- Zoeken op provincie is handig: zo kun je in de buurt zijn, maar toch in nieuwe buurten die je niet kent
+ 
+
+Bad:
+- Niet voor andere landen beschikbaar
+- Verwarrende icoontjes
+
+<br>
+
+### Pararius
+
+Good:
+- Inschrijven e-mail om op de hoogte te blijven
+- Uitklapbare filters, overweldigd niet gelijk
+- Duidelijke iconen
+
+Bad:
+- De homepagina is vrij leeg, geen populaire huizen
+
+## Conclusie
+
+<br>
+
+## Sources
+
+[Best, good and bad practices](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
+
+[Funda](Funda.nl)
+
+[www.jaap.nl](https://www.jaap.nl/koophuizen/)
+
+[Pararius](https://www.pararius.nl/koopwoningen)
