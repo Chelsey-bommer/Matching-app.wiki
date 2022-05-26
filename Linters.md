@@ -17,7 +17,7 @@ Linters kijken naar fouten in je code. Dit gaat om o.a. syntax errors, bugs en s
 |Customizable   |  +   |     -      |    +   |   
 |Duidelijke docs|  +-  |     +      |    -   |   
 
-Zelf ga ik StandardJS gebruiken. Dit is een wat nieuwere, populaire linter. Deze is handig, omdat er vaste regels zijn en hierom geen discussies met teamgenoten, als je deze hebt. Ook is Standardjs populair, omdat er geen moeilijke configuratie is, je begint zo!
+Zelf ga ik StandardJS gebruiken. Dit is een wat nieuwere, populaire linter. Deze is handig, omdat er vaste regels zijn en hierom geen discussies met teamgenoten, als je deze hebt. Ook is Standardjs populair, omdat er geen moeilijke configuratie is, je begint zo.
 
 
 <br>
