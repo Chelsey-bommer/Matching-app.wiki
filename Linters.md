@@ -17,7 +17,7 @@ Linters kijken naar fouten in je code. Dit gaat om o.a. syntax errors, bugs en s
 |Customizable   |  +   |     -      |    +   |   
 |Duidelijke docs|  +-  |     +      |    -   |   
 
-Zelf ga ik voor StandardJS. Het is voor mij belangrijker dat er duidelijke documentatie is, dan dat ik zelf regels kan toevoegen. <!-- change naar voor klanten-->
+Zelf ga ik StandardJS gebruiken. Dit is een wat nieuwere, populaire linter. Deze is handig, omdat er vaste regels zijn en hierom geen discussies met teamgenoten, als je deze hebt. Ook is Standardjs populair, omdat er geen moeilijke configuratie is, je begint zo!
 
 
 <br>
@@ -31,7 +31,7 @@ Wat bekende formatters zijn:
 * Beautifier
 * Formatter.org: Deze is alleen online te gebruiken
 
-Zelf ga ik Prettier gebruiken, omdat <!-- ??? -->
+Zelf ga ik Prettier gebruiken, want dit is de populairste formatter die er is. Veel mensen raden deze aan. 
 
 <br>
 
@@ -66,12 +66,16 @@ In Sass kun je bijvoorbeeld:
 
 [Standardjs](https://standardjs.com/)
 
+[Why standardjs?](https://www.linkedin.com/pulse/why-use-javascript-standard-style-miguel-angel-dur%C3%A1n-garc%C3%ADa/)
+
 [Csslint](https://docs.sourcelevel.io/engines/csslint/)
 
 
 **Formatters**
 
 [Prettier](https://prettier.io/)
+
+[Why use prettier and ESLint together ](https://blog.theodo.com/2019/08/why-you-should-use-eslint-prettier-and-editorconfig-together/)
 
 
 **Build tools**
