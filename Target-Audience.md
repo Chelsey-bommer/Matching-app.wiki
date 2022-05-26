@@ -23,10 +23,13 @@ Het is belangrijk voor mensen om te weten hoeveel een huis gaat kosten, inclusie
 * Zijn de keuken en badkamer in goede staat
 * Zijn er parkeergelegenheden
 
+<br>
+
 ## Conclusie
 
 De belangrijkste dingen waar mensen op willen kunnen zoeken in zijn de omgeving(en voorzieningen hier), en de kosten van een nieuw huis. Deze aspecten gaan daarom gebruikt worden in Rooms, om op te kunnen zoeken. 
 
+<br>
 
 ## Sources
 
