@@ -46,3 +46,8 @@ Het is handig om in de package.json een pre-start script aan te maken, voor lint
 
 <img src = "https://user-images.githubusercontent.com/90182146/169706803-9fa9ff56-0244-4edc-b666-47ca1951fba2.png" width="700"/>
 <img src = "https://user-images.githubusercontent.com/90182146/169706804-31b0c025-eec2-4058-baa0-7e8999c33546.png" width="400"/>
+
+
+## Sources
+
+[Clean code javascript](https://github.com/ryanmcdermott/clean-code-javascript)
