@@ -19,7 +19,7 @@
 ## Server-side
  [Templating engine](https://github.com/Chelsey-bommer/Matching-app/wiki/templating-engine)  
  [Application structure](https://github.com/Chelsey-bommer/Matching-app/wiki/structure)  
- [Database structure](https://github.com/Chelsey-bommer/Matching-app/wiki/database)
+ [Database structure](https://github.com/Chelsey-bommer/Matching-app/wiki/database)  
  [Writing clean code](https://github.com/Chelsey-bommer/Matching-app/wiki/Clean-code)
 
 
