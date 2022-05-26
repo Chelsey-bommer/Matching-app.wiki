@@ -16,9 +16,22 @@ Hierom is het belangrijk om te kunnen zoeken op een specifieke omgeving en/of st
 
 Het is belangrijk voor mensen om te weten hoeveel een huis gaat kosten, inclusief dingen zoals verbouwingen of aanpassingen die nog moeten gebeuren. Daarom is het belangrijk om te letten op de algemene staat van een huis. Je zou ook van te voren al je eigen **budget** kunnen bepalen, en zo sowieso in de goede prijs categorie zitten.
 
+<br>
+
+**Wat kleinere dingen die mensen belangrijk vinden om te weten:**
+* Is het huis groot genoeg / zijn er genoeg kamers
+* Zijn de keuken en badkamer in goede staat
+* Zijn er parkeergelegenheden
+
+## Conclusie
+
+De belangrijkste dingen waar mensen op willen kunnen zoeken in zijn de omgeving(en voorzieningen hier), en de kosten van een nieuw huis. Deze aspecten gaan daarom gebruikt worden in Rooms, om op te kunnen zoeken. 
 
 
 ## Sources
 
 [Checklist huizen bezichtingen](https://www.wbwd.nl/blog/bezichtiging/)
+
 [Budget bepalen](https://hartvoorjehuis.nl/budget-verbouwen-bepalen/)
+
+[Checklist huis bezichtingen](https://www.makelaarsland.nl/blog/checklist-huis-bezichtigen/)
