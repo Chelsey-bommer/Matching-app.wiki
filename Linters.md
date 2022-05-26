@@ -80,4 +80,3 @@ In Sass kun je bijvoorbeeld:
 
 [sass-lang.com/](https://sass-lang.com/)
 
-[Clean code javascript](https://github.com/ryanmcdermott/clean-code-javascript)
