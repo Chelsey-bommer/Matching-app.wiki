@@ -16,6 +16,7 @@ Je hebt tussen API's nog verschillende categorieën: Web API's en externe API's.
 De app gaat om het zoeken van huizen/kamers. Hiervoor kun je voorkeuren invullen, namelijk je budget en de stad waar je wilt wonen. 
 
 **Web API**: Een die je locatie kan vinden, deze gaat gebruikt worden voor de locatie die de externe API gebruikt.
+
 **Externe API** : Een lijst met steden in de buurt van jouw locatie, waaruit je kan kiezen in mijn formulier. Zo kunnen er huizen in de nabije omgeving gevonden kunnen worden. Dit zorgt voor gepersonaliseerd zoeken, dit is gebruiksvriendelijker.  
 
 
@@ -30,9 +31,9 @@ Om de beste te vinden zijn er een paar externe API's vergeleken in deze tabel.
 
 |        |Topografie API |Countries&Cities API |GeoDB   |Spot API |
 |---     |---            |---                  |---     |---      |
-|Voor JS |     +         |          +          |   +    |    +    |
+|Voor Javascript |     +         |          +          |   +    |    +    |
 |Gratis  |     +         |          -+         |   +    |    +    |
-|Duidelijke docs|   +-   |          +          |   +    |    +*   |
+|Duidelijke documentatie|   +-   |          +          |   +    |    +*   |
 
 **Legenda:**
 
@@ -42,9 +43,9 @@ Om de beste te vinden zijn er een paar externe API's vergeleken in deze tabel.
 
 ## Conclusie
 
-Aan de tabel is te zien dat voor dit project GeoDB API gebruikt worden. Dit is de beste optie, omdat deze gratis is en makkelijk in gebruik is. Ook is deze in meerdere talen te gebruiken. 
+Aan de tabel is te zien dat voor dit project GeoDB API gebruikt worden. Dit is de beste optie, omdat deze gratis is en duidelijke documentatie heeft. GeoDB (cities) API is ook 9.9/10 populair op Rapidapi en heeft nog steeds actieve discussies, waardoor er ook gegarandeerd altijd hulp bereikbaar is. 
 
-Voor de web API wordt Geolocation API gebruikt, omdat dit de bekendste is.
+Voor de web API wordt Geolocation API gebruikt, omdat deze veel gebruikt is en wordt aangeraden door Mozilla Developer.
 
 ## Sources
 
