@@ -5,7 +5,7 @@
 [Requirements](https://github.com/Chelsey-bommer/Matching-app/wiki/Requirements)    
 [Best, Good & Bad practices](https://github.com/Chelsey-bommer/Matching-app/wiki/Best,-good-&-bad-practices)   
 [Design & Styling](https://github.com/Chelsey-bommer/Matching-app/wiki/design)  
- [Interface & Flow](https://github.com/Chelsey-bommer/Matching-app/interface)  
+ [Interface & Flow](https://github.com/Chelsey-bommer/Matching-app/wiki/Interface-and-flow)  
 
 
 ## Configuration
