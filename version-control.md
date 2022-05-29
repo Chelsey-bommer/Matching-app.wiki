@@ -1,20 +1,13 @@
-
-Hier komt mijn git strategie. 
-* Hoe zien mijn commit messages eruit?
-* Welke Branching strategie ga ik gebruiken?
-
-<br>
-
 ## Commit messages
 
 Het is belangrijk om goede commit messages te hebben, zodat je later elke commit makkelijk kan terug vinden. 
 
-Wat vind ik zelf belangrijk voor mijn messages:
+Wat belangrijk is voor messages in deze repo:
 * Kort 
 * Overzichtelijk
 * Inhoudelijk duidelijk wat ik heb gedaan
 
-Tips van FreeCodeCamp & InitialCommit die ik zelf ook handig vind:
+Tips van FreeCodeCamp & InitialCommit die ook handig zijn:
 * Gebruik capitalization
 * Specificeer het type commit. Example: Bugfix, Update, Docs
 * Maak duidelijk waarom je de commits maakt
@@ -22,7 +15,11 @@ Tips van FreeCodeCamp & InitialCommit die ik zelf ook handig vind:
 
 ### Conclusie
 
-Mijn git messages worden duidelijk en overzichtelijk door : kortheid, type commits, waarom en de imperative mood. 
+Mijn git messages worden duidelijk en overzichtelijk door : kortheid, type commits, waarom en de imperative mood. Het gebruik van de type commits gebeuren vooral met de volgende woorden:
+- Style/Styling
+- fix
+- add
+- remove
 
 <br>
 
