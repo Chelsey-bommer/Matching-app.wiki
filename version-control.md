@@ -39,7 +39,7 @@ Dan heb je nog wat kleinere branches voor:
 * Hotfix -> Een snelle fix tussendoor
 * Release -> deze verzamelt alles voor een nieuwe release naar de main
 
-Een nadeel dat hier wel bij staat is dat je git history moeilijk wordt om te lezen, dus dit lijkt me daarom geen goede optie voor mij.
+Een nadeel dat hier wel bij staat is dat je git history moeilijk wordt om te lezen, dus dit is geen goede optie als je vaak de history nodig hebt.
 
 <br>
 
@@ -67,7 +67,7 @@ De GitLab Flow werkt met de volgende 11 regels:
 1. Fix bugs in master first and release branches second.
 1. Commit messages reflect intent.
 
-Deze is vrij ingewikkeld om mee te werken, dus deze lijkt me daarom niet geschikt voor mij. 
+Deze is vrij ingewikkeld om mee te werken, dus deze is niet geschikt voor beginners in de git strategieën.
 
 <br>
 
