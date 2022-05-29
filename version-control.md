@@ -73,7 +73,7 @@ Deze is vrij ingewikkeld om mee te werken, dus deze lijkt me daarom niet geschik
 
 ### Conclusie
 
-De beste optie is de Github Flow. Deze is simpel en overzichtelijk, en ook niet te moeilijk om alles te onthouden. 
+De beste optie voor beginners is de Github Flow. Deze is simpel en overzichtelijk, en ook niet te moeilijk om alles te onthouden. 
 
 <br>
 
