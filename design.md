@@ -22,6 +22,8 @@ Voor de warme kleuren is er gezocht op een warm kleurenpalet, en daar is deze ui
 Om ronde vormen in de site te brengen, hebben alle componenten een border-radius.  
 
 
+## States
+
 ## Sources
 
 [https://www.fonq.nl/inspiratie/tips-advies/6-tips-voor-meer-gezelligheid-in-de-woonkamer/1500/ ](https://www.fonq.nl/inspiratie/tips-advies/6-tips-voor-meer-gezelligheid-in-de-woonkamer/1500/ )
