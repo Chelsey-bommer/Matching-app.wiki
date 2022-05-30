@@ -18,14 +18,11 @@ Dit gaat dan om het budget en hoeveel kamers in het huis. Het idee is dat je dez
 
 ### Met alle Javascript en CSS
 Met alle functies werkend zou het er zo gaan uitzien: 
-* Kies uw budget: met meerdere budget opties, bijvoorbeeld 500-600 per maand etc. Dit komt dan in een lijst te staan waar je uit kan kiezen.
-* Kies hoe veel kamers u wilt: Dit eigenlijk hetzelfde als hierboven, met opties van 1-5.
+* Kies uw budget: met meerdere budget opties, bijvoorbeeld 500-600 per maand etc. Dit kun je dan kiezen met een handige slider.
+* Kies de stad waar je wilt wonen: Door middel van API's krijg je hier een dropdown met verschillende steden dichtbij, waar je uit kunt kiezen.
 
 ### Zonder Javascript
-Zonder de Javascript zou het er uitzien als gewoon velden waarin je je budget en hoeveel kamers invult. Het werkt nog steeds, maar is minder handig. 
-
-### Zonder CSS
-Zonder CSS is de werking nog het zelfde, maar ziet het er dus minder mooi uit. 
+Zonder de Javascript zou het er uitzien als gewoon velden waarin je je budget en de stad invult. Het werkt nog steeds, maar is minder handig. 
 
 
 <br>
@@ -34,16 +31,18 @@ Zonder CSS is de werking nog het zelfde, maar ziet het er dus minder mooi uit.
 ## Componenten van sites die ik gebruik waar dit op lijkt
 
 ### Dropdown
-Bij Google agenda heb je wanneer je een nieuwe afspraak wilt maken, altijd dat je een tijd kan neerzetten. Wanneer je de tijd klikt komt er een vaste lijst met tijden die je kan aanklikken. Je kunt deze ook nog zelf handmatig intypen. Zo wil ik dat mijn component ook gaat werken. 
+Bij Google agenda heb je wanneer je een nieuwe afspraak wilt maken, altijd dat je een tijd kan neerzetten. Wanneer je de tijd klikt komt er een vaste lijst met tijden die je kan aanklikken. Zo wil ik dat mijn component ook gaat werken. 
 
-![calendar](https://user-images.githubusercontent.com/90182146/167370592-da9c59fa-df9b-4305-b765-ced6d3aec38c.jpg)
+<img src="https://user-images.githubusercontent.com/90182146/167370592-da9c59fa-df9b-4305-b765-ced6d3aec38c.jpg" width="700" />
 
 
 <br>
 
 ### Slider
 
-<!-- Voeg hier nog een voorbeeld van de slider toe -->
+Ik wil een slider gebruiken om het budget te kiezen. Dit is handiger dan een textfield, omdat je zo ook gelijk de limieten kunt zien. 
+
+<img src="https://user-images.githubusercontent.com/90182146/170959639-20895749-6dff-438c-bb23-655a9288b7f2.png" width="700" />
 
 
 <br>
@@ -58,3 +57,5 @@ Bij Google agenda heb je wanneer je een nieuwe afspraak wilt maken, altijd dat j
 
 
 ## Sources
+
+[https://www.w3schools.com/howto/howto_js_rangeslider.asp](https://www.w3schools.com/howto/howto_js_rangeslider.asp)
