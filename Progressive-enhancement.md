@@ -50,7 +50,16 @@ Ik wil een slider gebruiken om het budget te kiezen. Dit is handiger dan een tex
 
 ## How it's made 
 
-<!-- Leg uit van de show/hide visibility, wanneer de window geladen is.   -->
+Door middel van een functie die gebeurd wanneer alles geladen is, komt de drop down te voorschijn, en verdwijnt de text-field. Vervolgens zoekt de Geolocation API naar je locatie, in coördinaten. Deze stuurt hij naar de GeoDB API, die door deze locatie een lijst met steden in de buurt ophaalt. 
+
+Zonder JS:
+
+<img src="https://user-images.githubusercontent.com/90182146/170982981-59f5bbb1-e6eb-40a3-8c8f-c8f0e3952219.png" width="500" />
+
+Met Javascript:
+
+<img src="https://user-images.githubusercontent.com/90182146/170983064-69f0c0a5-fc62-40af-b957-6ba871b89ca7.png" width="500" />
+
 
 
 <br>
