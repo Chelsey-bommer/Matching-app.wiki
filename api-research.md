@@ -19,6 +19,7 @@ De app gaat om het zoeken van huizen/kamers. Hiervoor kun je voorkeuren invullen
 
 **Externe API** : Een lijst met steden in de buurt van jouw locatie, waaruit je kan kiezen in mijn formulier. Zo kunnen er huizen in de nabije omgeving gevonden kunnen worden. Dit zorgt voor gepersonaliseerd zoeken, dit is gebruiksvriendelijker.  
 
+Zie de proces pagina voor eerdere ideeën over API's in de Rooms site. 
 
 <br>
 
