@@ -12,7 +12,6 @@
  [Version Control](https://github.com/Chelsey-bommer/Matching-app/wiki/version-control)   
  [Local Dev Environment](https://github.com/Chelsey-bommer/Matching-app/wiki/Local-Dev-Environment)   
  [Linters and Standards](https://github.com/Chelsey-bommer/Matching-app/wiki/Linters)  
- [Deployment](https://github.com/Chelsey-bommer/Matching-app/wiki/deployment)  
 
 
 
@@ -23,14 +22,11 @@
  [Writing clean code](https://github.com/Chelsey-bommer/Matching-app/wiki/Clean-code)
 
 
-
 ## Client-side
  [Progressive Enhancement](https://github.com/Chelsey-bommer/Matching-app/wiki/Progressive-enhancement)  
  [API's research](https://github.com/Chelsey-bommer/Matching-app/wiki/api-research)  
 
 
-
 ## Meta 
- [Feedback](https://github.com/Chelsey-bommer/Matching-app/wiki/feedback)  
  [Process](https://github.com/Chelsey-bommer/Matching-app/wiki/process)  
  [Resources](https://github.com/Chelsey-bommer/Matching-app/wiki/resources)
