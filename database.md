@@ -8,9 +8,9 @@ Mijn database is opgezet met 2 collecties. In users wordt alle userdata opgeslag
 
 ### Data types 
 
-Voor Data types in mijn database gebruik ik bij alle string. Voor de prijs wilde ik eigenlijk een number datatype gebruiken, maar wanneer ik dit met integer probeerde kwamen de resultaten niet uit mijn database. Daarom zijn de nummers ook een string, omdat dit geen problemen geeft in Javascript (die nummers in een string ook kan zien als puur nummers). 
+Voor Data types in mijn database gebruik ik bij alle string, behalve de prijs. Voor de prijs gebruik ik integer64, omdat hele nummers zo in MongoDB gezet worden. 
 
-<img src="https://user-images.githubusercontent.com/90182146/170993599-d013e9ab-2ea4-47b8-8adf-fbde222b4e5d.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/90182146/171155255-db42bab8-43dc-4db5-819a-8c4a400aaf34.png" width="1000"/>
 
 
 
