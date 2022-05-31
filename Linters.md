@@ -54,33 +54,22 @@ In Sass kun je bijvoorbeeld:
 
 ## Sources
 
-**Linters**
+CSS with&superpowers. Sass. (n.d.). Retrieved May 11, 2022, from https://sass-lang.com/ 
 
-[What is a linter](https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it)
+Garcia, M. A. D. (2018, March 8). Why to use JavaScript standard style? LinkedIn. Retrieved May 26, 2022, from https://www.linkedin.com/pulse/why-use-javascript-standard-style-miguel-angel-dur%C3%A1n-garc%C3%ADa/ 
 
-[Awesome linters](https://github.com/caramelomartins/awesome-linters#javascript)
+Guimarães, G. (2020, July 3). What is a linter and why your team should use it? SourceLevel. Retrieved May 10, 2022, from https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it 
 
-[Clinton](https://github.com/SamVerschueren/clinton)
+Hendriks, F. (2019, August 21). Why you should use ESLint, Prettier &amp; Editorconfig. Theodo. Retrieved May 31, 2022, from https://blog.theodo.com/2019/08/why-you-should-use-eslint-prettier-and-editorconfig-together/ 
 
-[Eslint](https://eslint.org/)
+JavaScript Standard Style. Standard. (n.d.). Retrieved May 10, 2022, from https://standardjs.com/ 
 
-[Standardjs](https://standardjs.com/)
+Martins, C. (n.d.). Caramelomartins/Awesome-Linters: A community-driven list of awesome linters. GitHub. Retrieved May 10, 2022, from https://github.com/caramelomartins/awesome-linters#javascript 
 
-[Why standardjs?](https://www.linkedin.com/pulse/why-use-javascript-standard-style-miguel-angel-dur%C3%A1n-garc%C3%ADa/)
+Monus, A. (2018, May 1). Popular CSS preprocessors with examples: SASS, less &amp; stylus. Raygun Blog. Retrieved May 11, 2022, from https://raygun.com/blog/css-preprocessors-examples/ 
 
-[Csslint](https://docs.sourcelevel.io/engines/csslint/)
+Pluggable javascript linter. ESLint. (n.d.). Retrieved May 10, 2022, from https://eslint.org/ 
 
+Prettier · opinionated code formatter. Prettier. (n.d.). Retrieved May 10, 2022, from https://prettier.io/ 
 
-**Formatters**
-
-[Prettier](https://prettier.io/)
-
-[Why use prettier and ESLint together ](https://blog.theodo.com/2019/08/why-you-should-use-eslint-prettier-and-editorconfig-together/)
-
-
-**Build tools**
-
-[css-preprocessors-examples/](https://raygun.com/blog/css-preprocessors-examples/)
-
-[sass-lang.com/](https://sass-lang.com/)
-
+Verschueren, S. (n.d.). Samverschueren/Clinton: Project style linter. GitHub. Retrieved May 10, 2022, from https://github.com/SamVerschueren/clinton
