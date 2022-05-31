@@ -48,10 +48,12 @@ Wat is wel goed voor mijn website: Kunnen kijken dicht in de buurt (Hier gaan de
 
 ## Sources
 
-[Best, good and bad practices](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
+CMD methods pack. CMD Methods Pack - find a combination of research methods that suit your needs. (2015). Retrieved May 26, 2022, from https://cmdmethods.nl/cards/library/best-good-and-bad-practices 
 
-[Funda](Funda.nl)
+Hier Vindt Nederland een Thuis. Huis kopen? Huizen te koop in heel Nederland – Kijk op Pararius! (n.d.). Retrieved May 26, 2022, from https://www.pararius.nl/koopwoningen 
 
-[www.jaap.nl](https://www.jaap.nl/koophuizen/)
+Koopwoningen in Nederland. Huizen te koop in Nederland - Koopwoningen Nederland [JAAP.NL]. (n.d.). Retrieved May 26, 2022, from https://www.jaap.nl/koophuizen/ 
 
-[Pararius](https://www.pararius.nl/koopwoningen)
+Zoek Huizen en appartementen Te Koop in Nederland [Funda]. Funda. (n.d.). Retrieved May 25, 2022, from https://www.funda.nl/ 
+
+
