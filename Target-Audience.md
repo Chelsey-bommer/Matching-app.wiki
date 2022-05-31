@@ -33,8 +33,11 @@ De belangrijkste dingen waar mensen op willen kunnen zoeken in zijn de omgeving(
 
 ## Sources
 
-[Checklist huizen bezichtingen](https://www.wbwd.nl/blog/bezichtiging/)
+Bezichtigen als een echte pro met Deze handige checklist Huis bezichtigen. Makelaarsland. (2021, April 12). Retrieved May 26, 2022,  
+ from https://www.makelaarsland.nl/blog/checklist-huis-bezichtigen/ 
 
-[Budget bepalen](https://hartvoorjehuis.nl/budget-verbouwen-bepalen/)
+Checklist voor het Bezichtigen van een huurwoning. Wonen Boven Winkels Deventer. (2022, May 12). Retrieved May 26, 2022,  
+ from https://www.wbwd.nl/blog/bezichtiging/ 
 
-[Checklist huis bezichtingen](https://www.makelaarsland.nl/blog/checklist-huis-bezichtigen/)
+Je budget voor het Verbouwen Bepalen: Zo Doe Je Dat. Hart voor je Huis. (2021, November 15). Retrieved May 26, 2022,   
+from https://hartvoorjehuis.nl/budget-verbouwen-bepalen/ 
