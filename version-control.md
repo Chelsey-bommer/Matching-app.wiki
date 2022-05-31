@@ -78,8 +78,9 @@ De beste optie voor beginners is de Github Flow. Deze is simpel en overzichtelij
 <br>
 
 ## Sources
-[https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)
 
-[https://initialcommit.com/blog/git-commit-messages-best-practices#general-commit-message-guidelines](https://initialcommit.com/blog/git-commit-messages-best-practices#general-commit-message-guidelines)
+Matthew Forsyth. (2022, March 26). Git commit messages: Best practices &amp; guidelines. Initial Commit. Retrieved May 2, 2022, from https://initialcommit.com/blog/git-commit-messages-best-practices#general-commit-message-guidelines 
 
-[https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy ](https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy )
+Pina, N. (2022, January 4). How to write better git commit messages – a step-by-step guide. freeCodeCamp.org. Retrieved May 2, 2022, from https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/ 
+
+What is the best git branch strategy?: Git best practices. GitKraken. (2021, July 27). Retrieved May 2, 2022, from https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy 
