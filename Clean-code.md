@@ -46,4 +46,4 @@ Het is handig om in de package.json een pre-start script aan te maken, voor lint
 
 ## Sources
 
-[Clean code javascript](https://github.com/ryanmcdermott/clean-code-javascript)
+Mcdermott, R. (n.d.). Ryanmcdermott/Clean-code-javascript: Clean code concepts adapted for JavaScript. GitHub. Retrieved May 20, 2022, from https://github.com/ryanmcdermott/clean-code-javascript 
