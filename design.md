@@ -34,11 +34,13 @@ In de website zitten ook states, voor feedback. Wanneer je over een knop of een 
 
 ## Sources
 
-[https://www.fonq.nl/inspiratie/tips-advies/6-tips-voor-meer-gezelligheid-in-de-woonkamer/1500/ ](https://www.fonq.nl/inspiratie/tips-advies/6-tips-voor-meer-gezelligheid-in-de-woonkamer/1500/ )
+6 Tips voor meer gezelligheid in de woonkamer. fonq.nl. (n.d.). Retrieved May 30, 2022, from https://www.fonq.nl/inspiratie/tips-advies/6-tips-voor-meer-gezelligheid-in-de-woonkamer/1500/ 
 
-[https://sfeeraandemuur.nl/blog/tips/hoe-maak-je-een-gezellige-sfeer-in-huis/](https://sfeeraandemuur.nl/blog/tips/hoe-maak-je-een-gezellige-sfeer-in-huis/)
+Color palette: #483434 #6B4F4F #EED6C4 #fff3e4 - color hunt. Color Palette: #483434 #6B4F4F #EED6C4 #FFF3E4 - Color Hunt. (n.d.). Retrieved May 30, 2022, from https://colorhunt.co/palette/4834346b4f4feed6c4fff3e4 
 
-[https://colorhunt.co/palette/4834346b4f4feed6c4fff3e4](https://colorhunt.co/palette/4834346b4f4feed6c4fff3e4)
+Hoe maak je een gezellige sfeer in huis?: Tips! Sfeer aan de Muur. (2019, June 5). Retrieved May 30, 2022, from https://sfeeraandemuur.nl/blog/tips/hoe-maak-je-een-gezellige-sfeer-in-huis/ 
+
+
 
 
 
