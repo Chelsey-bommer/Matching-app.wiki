@@ -41,18 +41,16 @@ Zelf gebruik ik EJS. EJS is het handigst voor beginners, omdat je naast de tags 
 
 ## Sources
 
-[https://github.com/pugjs/pug ](https://github.com/pugjs/pug )
+Ajagunna, S. (2021, April 16). Top express.js template engines for dynamic HTML pages. LogRocket Blog. Retrieved May 4, 2022, from https://blog.logrocket.com/top-express-js-template-engines-for-dynamic-html-pages/ 
 
-[https://handlebarsjs.com/guide/expressions.html#basic-usage](https://handlebarsjs.com/guide/expressions.html#basic-usage)
+EJS. (n.d.). Retrieved May 3, 2022, from https://ejs.co/ 
 
-[https://ejs.co/](https://ejs.co/)
+Handlebars. (n.d.). Retrieved May 3, 2022, from https://handlebarsjs.com/guide/expressions.html#basic-usage 
 
+Ivanovs, A. (2022, March 9). Top 14 templating engines for JavaScript to improve and simplify your workflow 2022. Colorlib. Retrieved May 3, 2022, from https://colorlib.com/wp/top-templating-engines-for-javascript/ 
 
+Pugjs. (n.d.). Pugjs/Pug: Pug – robust, elegant, feature rich template engine for Node.js. GitHub. Retrieved May 3, 2022, from https://github.com/pugjs/pug 
 
-[https://blog.logrocket.com/top-express-js-template-engines-for-dynamic-html-pages/](https://blog.logrocket.com/top-express-js-template-engines-for-dynamic-html-pages/)
+Template engines. Template Engines. (2017). Retrieved May 3, 2022, from https://expressjs.com/en/resources/template-engines.html 
 
-[https://colorlib.com/wp/top-templating-engines-for-javascript/](https://colorlib.com/wp/top-templating-engines-for-javascript/)
-
-[https://expressjs.com/en/resources/template-engines.html](https://expressjs.com/en/resources/template-engines.html)
-
-[https://www.developerdrive.com/best-javascript-templating-engines/](https://www.developerdrive.com/best-javascript-templating-engines/)
+Vella, A., &amp; Ansari, R. (2021, December 23). 7 javascript templating engines with code examples - developer drive. Web Development Blog, News and Tutorials | DeveloperDrive.com. Retrieved May 4, 2022, from https://www.developerdrive.com/best-javascript-templating-engines/ 
