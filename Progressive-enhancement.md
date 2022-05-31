@@ -67,4 +67,4 @@ Met Javascript:
 
 ## Sources
 
-[https://www.w3schools.com/howto/howto_js_rangeslider.asp](https://www.w3schools.com/howto/howto_js_rangeslider.asp)
+How to - range sliders. How To Create Range Sliders. (n.d.). Retrieved May 4, 2022, from https://www.w3schools.com/howto/howto_js_rangeslider.asp 
