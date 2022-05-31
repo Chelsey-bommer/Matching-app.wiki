@@ -4,7 +4,10 @@ Font:
 Type, S. (n.d.). Inder Font. Google fonts. Retrieved May 5, 2022, from https://fonts.google.com/specimen/Inder#standard-styles  
 
 Gradient:
-Generator, maker, and background. CSS Gradient. (n.d.). Retrieved May 27, 2022, from https://cssgradient.io/ 
+Generator, maker, and background. CSS Gradient. (n.d.). Retrieved May 27, 2022, from https://cssgradient.io/
+
+img:
+https://knowyourmeme.com/memes/black-and-pink-meme-houses 
 
 
 ## Inspiratie om problemen op te lossen:
