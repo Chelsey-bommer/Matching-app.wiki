@@ -11,4 +11,5 @@
 
 Gebaseerd op de target audience pagina en de job story template van de source hieronder.
 
-[Replacing user stories with job stories](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27)
+Bezichtigen als een echte pro met Deze handige checklist Huis bezichtigen. Makelaarsland. (2021, April 12). Retrieved May 26, 2022,  
+ from https://www.makelaarsland.nl/blog/checklist-huis-bezichtigen/ 
