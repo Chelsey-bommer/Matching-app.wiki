@@ -50,12 +50,12 @@ Voor de web API wordt Geolocation API gebruikt, omdat deze veel gebruikt is en w
 
 ## Sources
 
-https://www.ibm.com/cloud/learn/api 
+Countries &amp; Cities API. (n.d.). Retrieved May 13, 2022, from https://documenter.getpostman.com/view/1134062/T1LJjU52#intro 
 
-[Restful API](https://www.pdok.nl/introductie/-/article/basisregistratie-topografie-brt-topnl)
+IBM Cloud Education. (n.d.). What is an application programming interface (API). IBM. Retrieved May 2, 2022, from https://www.ibm.com/cloud/learn/api 
 
-[Countries & Cities API](https://documenter.getpostman.com/view/1134062/T1LJjU52#intro)
+Mogley, M. (n.d.). GeoDB Cities Api Documentation (wirefreethought). RapidAPI. Retrieved May 13, 2022, from https://rapidapi.com/wirefreethought/api/geodb-cities/ 
 
-[GeoDB-cities API](https://rapidapi.com/wirefreethought/api/geodb-cities/)
+Navigatie. PDOK. (n.d.). Retrieved May 12, 2022, from https://www.pdok.nl/introductie/-/article/basisregistratie-topografie-brt-topnl 
 
-[Spott API](https://www.spott.dev/)
+The API to find cities, countries and political divisions. (2019). Retrieved May 13, 2022, from https://www.spott.dev/ 
