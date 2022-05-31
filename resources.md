@@ -1,3 +1,28 @@
+## Styling
+
+Font:
+Type, S. (n.d.). Inder Font. Google fonts. Retrieved May 5, 2022, from https://fonts.google.com/specimen/Inder#standard-styles  
+
+Gradient:
+Generator, maker, and background. CSS Gradient. (n.d.). Retrieved May 27, 2022, from https://cssgradient.io/ 
+
+
+## Inspiratie om problemen op te lossen:
+
+Window onload:  
+Kantor, I. (2021, October 25). Page: Domcontentloaded, load, beforeunload, unload. The Modern JavaScript Tutorial. Retrieved May 8, 2022, from https://javascript.info/onload-ondomcontentloaded#window-onload 
+
+Show range value:  
+ R, R. (2012, December 1). HTML5 input type range show range value. Stack Overflow. Retrieved May 14, 2022, from https://stackoverflow.com/questions/10004723/html5-input-type-range-show-range-value 
+
+Stringify:  
+JSON.stringify() - javascript: MDN. JavaScript | MDN. (2021, March 26). Retrieved May 23, 2022, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify 
+
+Saving fetch data in a variable:
+[solved] javascript fetch API - how to save output to variable as an object (not the promise) - local coder. [Solved] Javascript Fetch API - How to save output to variable as an Object (not the Promise) - Local Coder. (n.d.). Retrieved May 23, 2022, from https://localcoder.org/javascript-fetch-api-how-to-save-output-to-variable-as-an-object-not-the-prom 
+
+<br>
+
 ## Alle huizen in de database
 
 ### Amsterdam:
@@ -39,25 +64,4 @@ https://www.funda.nl/koop/amstelveen/appartement-42716392-hoeksewaard-97/?naviga
 
 <br>
 
-## Styling
 
-Font:
-https://fonts.google.com/specimen/Inder#standard-styles 
-
-Gradient:
-https://cssgradient.io/ 
-
-
-## Inspiratie om problemen op te lossen:
-
-Window onload:  
-https://javascript.info/onload-ondomcontentloaded#window-onload  
-
-Show range value:  
-https://stackoverflow.com/questions/10004723/html5-input-type-range-show-range-value
-
-Stringify:  
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
-
-Saving fetch data in a variable:
-https://localcoder.org/javascript-fetch-api-how-to-save-output-to-variable-as-an-object-not-the-prom   
