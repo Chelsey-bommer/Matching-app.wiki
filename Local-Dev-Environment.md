@@ -72,11 +72,13 @@ In dit voorbeeld is voor uncompress de afkorting uc gemaakt, en hiermee kun je d
 
 ## Sources
 
+Aliasing. An Introduction to the Z Shell - Aliasing. (n.d.). Retrieved May 9, 2022, from https://zsh.sourceforge.io/Intro/intro_8.html 
 
-[Recommended Settings](https://betterprogramming.pub/my-7-recommended-settings-for-visual-studio-code-96fbd9f5e21a)
+Kamalizade, A. (2021, January 15). My 7 recommended settings for visual studio code. Medium. Retrieved May 9, 2022, from https://betterprogramming.pub/my-7-recommended-settings-for-visual-studio-code-96fbd9f5e21a 
 
-[Best VSCode Extensions](https://x-team.com/blog/best-vscode-extensions/)
+List of themes¶. Bash. (2020). Retrieved May 9, 2022, from https://bash-it.readthedocs.io/en/latest/themes-list/ 
 
-[CLI Bash Themes](https://bash-it.readthedocs.io/en/latest/themes-list/)
+Moor, T. D. (2021, April 1). 20 best VSCODE extensions to improve your productivity. X. Retrieved May 9, 2022, from https://x-team.com/blog/best-vscode-extensions/ 
 
-[Aliases](https://zsh.sourceforge.io/Intro/intro_8.html)
+
+
